@@ -1,0 +1,5 @@
+creditcard.csv
+.agents/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
