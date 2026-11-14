@@ -1,0 +1,9 @@
+.git
+.github
+creditcard.csv
+*.ipynb
+__pycache__
+*.pyc
+.env*.local
+venv
+.venv

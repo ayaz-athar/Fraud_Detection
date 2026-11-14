@@ -1,5 +1,30 @@
+# Data and models
 creditcard.csv
-.agents/
-.ipynb_checkpoints/
+*.joblib.bak
+
+# Node & Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Vercel
+.vercel/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
